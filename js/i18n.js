@@ -172,7 +172,35 @@ const OPTICS_I18N = {
     footerCopy: "© 2026 Ambystoma Technologies · 2D Optics Simulator · Hosted on GitHub Pages",
     footerLink1: "Official Portal",
     footerLink2: "Open Source",
-    footerLink3: "100% In-Browser"
+    footerLink3: "100% In-Browser",
+    // Donate Modal
+    btnDonate: "Donate",
+    donateModalBadge: "COMMUNITY & OPEN SOURCE",
+    donateModalTitle: "Support Ambystoma Technologies",
+    donateModalSubtitle: "Empowering open science, free tools, and tailored deep-tech solutions",
+    donateModalIntro: "At <strong>Ambystoma Technologies</strong>, alongside developing custom hardware and software solutions, we believe in democratizing access to science and computing. That is why we actively build and maintain <strong>100% free and Open Source tools</strong> for researchers, students, and lab professionals worldwide.<br><br>Donations directly fund infrastructure, ensure continuous maintenance, and empower us to keep creating public tools for everyone. Every contribution drives open science forward!",
+    donateGlobalRegion: "Anywhere in the world",
+    donateGlobalTitle: "PayPal International",
+    donateGlobalLabel: "PayPal Account / Email:",
+    donateCopyEmail: "Copy Email",
+    donateCopied: "Copied! ✓",
+    donateOpenPaypal: "Open PayPal ↗",
+    donateArgRegion: "From Argentina",
+    donateArgTitle: "Mercado Pago",
+    donateArgSubLabel: "Automatic monthly contribution:",
+    donateArgSubDesc: "Automatically support the development of free & Open Source scientific tools by Ambystoma Technologies every month. Pause or cancel anytime.",
+    donateMpBtn: "💙 Support Monthly via Mercado Pago ↗",
+    donateFooterNote: "💡 Thank you for empowering Latin American deep tech and open scientific research.",
+    donateCryptoRegion: "Decentralized / Web3",
+    donateCryptoTitle: "Cryptocurrency",
+    donateCryptoTabBtc: "Bitcoin (BTC)",
+    donateCryptoTabEth: "Ethereum (ETH)",
+    donateCryptoBtcLabel: "BTC Address (Native SegWit · BIP-84):",
+    donateCryptoEthLabel: "ETH Address (Ethereum Network · ERC-20):",
+    donateCopyBtc: "Copy BTC Address",
+    donateCopyEth: "Copy ETH Address",
+    donateCryptoBtcWarn: "<strong>SECURITY WARNING:</strong> Send only Bitcoin (BTC) to this address (Native SegWit BIP-84 format). Sending any other assets will result in permanent loss of your funds.",
+    donateCryptoEthWarn: "<strong>SECURITY WARNING:</strong> Send only Ethereum (ETH) to this address (Ethereum ERC-20 network). Sending any other assets will result in permanent loss of your funds."
   },
 
   es: {
@@ -343,28 +371,58 @@ const OPTICS_I18N = {
     footerCopy: "© 2026 Ambystoma Technologies · Simulador de Óptica 2D · Alojado en GitHub Pages",
     footerLink1: "Portal Oficial",
     footerLink2: "Código Abierto",
-    footerLink3: "100% en Navegador"
+    footerLink3: "100% en Navegador",
+    // Modal Donaciones
+    btnDonate: "Donar",
+    donateModalBadge: "COMUNIDAD Y OPEN SOURCE",
+    donateModalTitle: "Apoyar a Ambystoma Technologies",
+    donateModalSubtitle: "Impulsando la ciencia abierta, herramientas gratuitas y tecnología de vanguardia",
+    donateModalIntro: "En <strong>Ambystoma Technologies</strong>, además de desarrollar soluciones tecnológicas y científicas a medida, creemos firmemente en democratizar el acceso al conocimiento y la computación. Por ello, dedicamos gran parte de nuestro esfuerzo a crear y mantener <strong>herramientas 100% gratuitas y de código abierto (Open Source)</strong> para estudiantes, investigadores y laboratorios de todo el mundo.<br><br>Las donaciones nos permiten costear servidores, acelerar nuevas utilidades públicas y mantener vivas y actualizadas las herramientas disponibles. ¡Tu aporte voluntario hace una gran diferencia en la comunidad!",
+    donateGlobalRegion: "De cualquier parte del mundo",
+    donateGlobalTitle: "PayPal Internacional",
+    donateGlobalLabel: "Cuenta / Correo de PayPal:",
+    donateCopyEmail: "Copiar Correo",
+    donateCopied: "¡Copiado! ✓",
+    donateOpenPaypal: "Ir a PayPal ↗",
+    donateArgRegion: "Desde Argentina",
+    donateArgTitle: "Mercado Pago",
+    donateArgSubLabel: "Aporte mensual automático:",
+    donateArgSubDesc: "Apoya mes a mes de forma automática el desarrollo de herramientas científicas gratuitas y Open Source de Ambystoma Technologies. Puedes pausar o cancelar cuando quieras.",
+    donateMpBtn: "💙 Aportar mensualmente con Mercado Pago ↗",
+    donateFooterNote: "💡 Muchas gracias por apoyar la investigación científica independiente y el desarrollo tecnológico latinoamericano.",
+    donateCryptoRegion: "Descentralizado / Web3",
+    donateCryptoTitle: "Criptomonedas",
+    donateCryptoTabBtc: "Bitcoin (BTC)",
+    donateCryptoTabEth: "Ethereum (ETH)",
+    donateCryptoBtcLabel: "Dirección BTC (Native SegWit · BIP-84):",
+    donateCryptoEthLabel: "Dirección ETH (Red Ethereum · ERC-20):",
+    donateCopyBtc: "Copiar Dirección BTC",
+    donateCopyEth: "Copiar Dirección ETH",
+    donateCryptoBtcWarn: "<strong>AVISO DE SEGURIDAD:</strong> Envía únicamente Bitcoin (BTC) a esta dirección (formato Native SegWit BIP-84). Enviar otros activos resultará en la pérdida definitiva de tus fondos.",
+    donateCryptoEthWarn: "<strong>AVISO DE SEGURIDAD:</strong> Envía únicamente Ethereum (ETH) a esta dirección (red Ethereum ERC-20). Enviar otros activos resultará en la pérdida definitiva de tus fondos."
   }
 };
 
 window.OPTICS_I18N = OPTICS_I18N;
-window.currentLang = 'en';
+window.currentLang = 'es';
 
 window.t = function(key, params = {}) {
-  const lang = window.currentLang || 'en';
-  const dict = OPTICS_I18N[lang] || OPTICS_I18N['en'];
-  let text = dict[key] || (OPTICS_I18N['en'] && OPTICS_I18N['en'][key]) || key;
+  const lang = window.currentLang || 'es';
+  const dict = OPTICS_I18N[lang] || OPTICS_I18N['es'];
+  let text = dict[key] || (OPTICS_I18N['es'] && OPTICS_I18N['es'][key]) || key;
   for (const [pKey, pVal] of Object.entries(params)) {
     text = text.replace(new RegExp(`\\{${pKey}\\}`, 'g'), pVal);
   }
   return text;
 };
 
-window.setLanguage = function(lang) {
-  if (!OPTICS_I18N[lang]) lang = 'en';
+window.setLanguage = function(lang, savePreference = false) {
+  if (!OPTICS_I18N[lang]) lang = 'es';
   window.currentLang = lang;
   document.documentElement.lang = lang;
-  localStorage.setItem('optics_sim_lang', lang);
+  if (savePreference) {
+    localStorage.setItem('optics_sim_lang_v2', lang);
+  }
 
   const dict = OPTICS_I18N[lang];
 
@@ -389,7 +447,7 @@ window.setLanguage = function(lang) {
     }
   });
 
-  // Actualizar botones de banderas
+  // Actualizar botones SPA / ENG
   const btnEn = document.getElementById('btn-lang-en');
   const btnEs = document.getElementById('btn-lang-es');
   if (btnEn && btnEs) {
@@ -401,12 +459,87 @@ window.setLanguage = function(lang) {
   window.dispatchEvent(new CustomEvent('languageChanged', { detail: { lang } }));
 };
 
-// Inicialización de idioma en carga
-document.addEventListener('DOMContentLoaded', () => {
-  const saved = localStorage.getItem('optics_sim_lang');
-  if (saved === 'es') {
-    window.setLanguage('es');
+window.openDonateModal = function() {
+  const modal = document.getElementById('donate-modal');
+  if (modal) {
+    modal.style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+  }
+};
+
+window.closeDonateModal = function() {
+  const modal = document.getElementById('donate-modal');
+  if (modal) {
+    modal.style.display = 'none';
+    document.body.style.overflow = '';
+  }
+};
+
+window.closeDonateModalOnBackdrop = function(event) {
+  if (event.target.id === 'donate-modal') {
+    window.closeDonateModal();
+  }
+};
+
+window.switchCryptoTab = function(crypto) {
+  const modal = document.getElementById('donate-modal');
+  if (!modal) return;
+  modal.querySelectorAll('.donate-crypto-tab-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.getAttribute('data-crypto') === crypto);
+  });
+  modal.querySelectorAll('.donate-crypto-panel').forEach(panel => {
+    panel.classList.toggle('active', panel.getAttribute('data-crypto-panel') === crypto);
+  });
+};
+
+window.copyToClipboard = function(text, btnElement, successMsg, originalMsg) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(showSuccess).catch(fallback);
   } else {
-    window.setLanguage('en');
+    fallback();
+  }
+  function fallback() {
+    const textarea = document.createElement('textarea');
+    textarea.value = text;
+    textarea.style.position = 'fixed';
+    textarea.style.opacity = '0';
+    document.body.appendChild(textarea);
+    textarea.select();
+    try { document.execCommand('copy'); showSuccess(); } catch (err) { alert('Error: ' + text); }
+    document.body.removeChild(textarea);
+  }
+  function showSuccess() {
+    if (!btnElement) return;
+    btnElement.classList.add('copied');
+    const textSpan = btnElement.querySelector('span');
+    const okText = window.t('donateCopied') || (window.currentLang === 'en' ? 'Copied! ✓' : '¡Copiado! ✓');
+    if (textSpan) textSpan.textContent = okText;
+    setTimeout(() => {
+      btnElement.classList.remove('copied');
+      if (textSpan) {
+        const key = textSpan.getAttribute('data-i18n');
+        if (key && OPTICS_I18N[window.currentLang] && OPTICS_I18N[window.currentLang][key]) {
+          textSpan.innerHTML = OPTICS_I18N[window.currentLang][key];
+        } else {
+          textSpan.textContent = originalMsg;
+        }
+      }
+    }, 2200);
+  }
+};
+
+// Inicialización de idioma en carga (Español por defecto)
+document.addEventListener('DOMContentLoaded', () => {
+  const saved = localStorage.getItem('optics_sim_lang_v2');
+  if (saved === 'en') {
+    window.setLanguage('en', false);
+  } else {
+    window.setLanguage('es', false);
+  }
+});
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    window.closeDonateModal();
   }
 });
